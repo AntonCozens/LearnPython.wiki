@@ -6,6 +6,8 @@ terminates or not.
 I want to consider non terminating programs and
 when the machine breaks.
 
+[[File:./images.pio.png|caption]]
+
 == Observable Failure ==
 
 <pre>
