@@ -1,0 +1,9 @@
+= The Halting Problem =
+
+Traditionally the halting problem is concerned with
+whether a program running on a perfect computer
+terminates or not.
+I want to consider non terminating programs and
+when the machine breaks.
+
+== Observable Failure ==
