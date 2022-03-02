@@ -6,7 +6,7 @@ terminates or not.
 I want to consider non terminating programs and
 when the machine breaks.
 
-[[File:../blob/main/images/pio.png|caption]]
+[[https://github.com/AntonCozens/LearnPython/blob/main/images/pio.png|alt=Simple Clocked Computer]]
 
 == Observable Failure ==
 
