@@ -7,3 +7,16 @@ I want to consider non terminating programs and
 when the machine breaks.
 
 == Observable Failure ==
+
+<pre>
+while True:
+    print(datetime.datetime.now()
+</pre>
+
+== Unobservable Failure ==
+
+<pre>
+while True:
+    pass
+</pre>
+ 
