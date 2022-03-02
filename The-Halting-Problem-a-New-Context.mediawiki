@@ -1,4 +1,4 @@
-= The Halting Problem =
+== A New Context ==
 
 Traditionally the halting problem is concerned with
 whether a program running on a perfect computer
