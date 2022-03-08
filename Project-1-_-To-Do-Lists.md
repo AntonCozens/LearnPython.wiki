@@ -32,3 +32,24 @@ Adding more tasks.
 ['Task 1', 'Task 2', 'Task 3']
 ```
 
+## Encapsulation
+
+Encapsulation and domain specificific languages are related.
+We want to think in terms of tasks and todo lists not
+python lists.
+
+``` python
+todo = []
+
+def addtask(task):
+    todo.append(task)
+```
+
+``` python
+>>> from List001 import *
+>>> todo
+[]
+>>> addtask("T1") 
+>>> todo
+['T1']
+```
