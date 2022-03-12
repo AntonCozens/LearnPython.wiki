@@ -32,6 +32,9 @@ Adding more tasks.
 ['Task 1', 'Task 2', 'Task 3']
 ```
 
+The tasks being added at the end of the list.
+The first todo list will treat the tasks as a set.
+
 ## Encapsulation
 
 Encapsulation and domain specificific languages are related.
